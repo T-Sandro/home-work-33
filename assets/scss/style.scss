@@ -1,0 +1,29 @@
+$primary-color: #4CAF50;
+$secondary-color: #2c3e50;
+$text-color: #34495e;
+$background-color: #d71a33;
+
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 100vh;
+  background-color: $background-color;
+  color: $text-color;
+  margin: 0;
+  padding: 0;
+}
+
+
+.header {
+  background-color: $primary-color;
+  color: rgb(131, 8, 8);
+  padding: 1rem 2rem;
+  text-align: center;
+  background-color: #4CAF50;
+}
+
+h1{
+    color: #117714;
+    font-size: large;
+    display: flex;
+}
